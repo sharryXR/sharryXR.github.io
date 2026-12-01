@@ -5,7 +5,7 @@ This repository is built from a private source archive. The public asset set is 
 ## Approved assets
 
 - Portrait image for homepage and social preview
-- Current CV PDF
+- Current English and Chinese CV PDFs
 - One GUIDE framework figure
 - One MatToolBench system figure
 

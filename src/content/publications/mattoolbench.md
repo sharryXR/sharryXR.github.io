@@ -10,9 +10,9 @@ authors:
   - Kai Yu
   - Xin Chen
   - Lu Chen
-year: 2026
-status: preprint
-venueDisplay: arXiv Preprint, 2026
+year: 2027
+status: published
+venueDisplay: AAAI 2027 (Accepted)
 role: Co-first Author
 summary: A real-environment benchmark with 204 tasks across 10 materials science tools, covering GUI operation, OriginPro scripting, and database queries, with expert-defined partial-credit scoring.
 selected: true
@@ -29,4 +29,4 @@ links:
 
 MatToolBench evaluates multimodal agents in a Windows 11 environment across GUI operation, OriginPro scripting, and materials database queries, with additional diagnostic tasks for cross-tool workflows.
 
-Domain experts define fine-grained scoring criteria, and the GUI evaluator achieves an average F1 of 0.98. Across seven evaluated models, the highest success rates are 25% for GUI tasks and 45% for code tasks, exposing gaps in specialized workflow knowledge and artifact handoff.
+Domain experts define fine-grained scoring criteria, and the GUI evaluator achieves an average F1 of 0.98. Across seven evaluated models, the highest success rates are 25% for GUI tasks and 45% for code tasks, exposing gaps in specialized workflow knowledge and artifact handoff. The paper was accepted to AAAI 2027.

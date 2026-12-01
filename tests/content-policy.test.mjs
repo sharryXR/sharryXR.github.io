@@ -81,15 +81,21 @@ test('ASIL publication exposes its accepted venue and public resources', async (
   assert.match(source, /https:\/\/huggingface\.co\/datasets\/sharryXR\/asil-training-data/);
 });
 
-test('MatToolBench publication identifies its public arXiv preprint', async () => {
-  const source = await readFile(
-    new URL('../src/content/publications/mattoolbench.md', import.meta.url),
-    'utf8'
-  );
+test('MatToolBench publication exposes its accepted AAAI 2027 venue and public resources', async () => {
+  const [source, projectSource] = await Promise.all([
+    readFile(new URL('../src/content/publications/mattoolbench.md', import.meta.url), 'utf8'),
+    readFile(new URL('../src/content/projects/mattoolbench.md', import.meta.url), 'utf8')
+  ]);
 
-  assert.match(source, /^status: preprint$/m);
-  assert.match(source, /^venueDisplay: arXiv Preprint, 2026$/m);
+  assert.match(source, /^year: 2027$/m);
+  assert.match(source, /^status: published$/m);
+  assert.match(source, /^venueDisplay: AAAI 2027 \(Accepted\)$/m);
+  assert.match(source, /^role: Co-first Author$/m);
+  assert.match(source, /https:\/\/arxiv\.org\/abs\/2609\.37053/);
+  assert.match(source, /https:\/\/mattoolbench\.github\.io\//);
+  assert.match(source, /https:\/\/github\.com\/meiwu5\/MatToolBench/);
   assert.doesNotMatch(source, /statusLabel: In Preparation|^status: in-preparation$/m);
+  assert.match(projectSource, /Accepted to AAAI 2027\./);
 });
 
 test('Qwen-CUA technical report records named authorship and core contribution', async () => {

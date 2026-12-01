@@ -13,6 +13,7 @@ contributions:
   - Built isolated Windows 11 execution environments with standardized reset and evaluation hooks.
   - Helped define expert-guided partial-credit scoring and modality-specific evaluation for GUI states, exported figures, and database query outputs.
 results:
+  - Accepted to AAAI 2027.
   - Evaluated seven multimodal models; the best GUI and code task success rates reached only 25% and 45%, respectively.
   - Validated the GUI evaluation pipeline with an average F1 of 0.98.
   - Identified failures in domain-specific workflow knowledge and cross-tool artifact handoff.
@@ -44,4 +45,4 @@ The benchmark is not only a task list. It also depends on a stable runner, envir
 
 ## Research value
 
-The results show that success on general software benchmarks does not reliably transfer to scientific workflows. Failures involve specialized operational knowledge, sparse pretraining coverage, cross-tool artifact handoff, and critical software states exposed only visually.
+The results show that success on general software benchmarks does not reliably transfer to scientific workflows. Failures involve specialized operational knowledge, sparse pretraining coverage, cross-tool artifact handoff, and critical software states exposed only visually. The work was accepted to AAAI 2027.
