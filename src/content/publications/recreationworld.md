@@ -39,7 +39,7 @@ year: 2026
 status: preprint
 venueDisplay: arXiv Technical Report, 2026
 order: 2
-role: Contributing Author
+role: Core Contributor
 summary: A framework for training and evaluating hybrid agents that explore interfaces, write code, and verify running applications across Ubuntu, macOS, Windows, Android, and Web, with 250 held-out RecreationBench tasks.
 selected: false
 links:

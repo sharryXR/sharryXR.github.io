@@ -114,6 +114,20 @@ test('Qwen-CUA technical report records named authorship and core contribution',
   assert.match(source, /https:\/\/arxiv\.org\/abs\/2608\.02352/);
 });
 
+test('RecreationWorld technical report records named authorship and core contribution', async () => {
+  const source = await readFile(
+    new URL('../src/content/publications/recreationworld.md', import.meta.url),
+    'utf8'
+  );
+
+  assert.match(source, /^title: "RecreationWorld: Scalable and Verifiable Environments for Hybrid Computer-Use Agents"$/m);
+  assert.match(source, /^  - Rui Xie$/m);
+  assert.match(source, /^status: preprint$/m);
+  assert.match(source, /^venueDisplay: arXiv Technical Report, 2026$/m);
+  assert.match(source, /^role: Core Contributor$/m);
+  assert.match(source, /https:\/\/arxiv\.org\/abs\/2609\.22000/);
+});
+
 test('ASIL project is featured with the benchmark-effect cover asset', async () => {
   const source = await readFile(
     new URL('../src/content/projects/asil.md', import.meta.url),
