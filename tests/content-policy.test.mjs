@@ -87,6 +87,7 @@ test('MatToolBench publication exposes its accepted AAAI 2027 venue and public r
     readFile(new URL('../src/content/projects/mattoolbench.md', import.meta.url), 'utf8')
   ]);
 
+  assert.match(source, /^authorDisplay: "Mei Wu\*, Rui Xie\*, Runyu Zhang, Yuqiang Li, Tianfan Fu, Bo Chen, Kai Yu, Xin Chen, Lu Chen \(\* equal contribution\)"$/m);
   assert.match(source, /^year: 2027$/m);
   assert.match(source, /^status: published$/m);
   assert.match(source, /^venueDisplay: AAAI 2027 \(Accepted\)$/m);

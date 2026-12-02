@@ -10,6 +10,7 @@ authors:
   - Kai Yu
   - Xin Chen
   - Lu Chen
+authorDisplay: "Mei Wu*, Rui Xie*, Runyu Zhang, Yuqiang Li, Tianfan Fu, Bo Chen, Kai Yu, Xin Chen, Lu Chen (* equal contribution)"
 year: 2027
 status: published
 venueDisplay: AAAI 2027 (Accepted)
